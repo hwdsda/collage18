@@ -3,7 +3,7 @@
 
 Usage:
     python src/collage18/build_collage.py PHOTO_DIR [-o collage_18.png] [--title "Happy Birthday Amy"]
-                            [--date "December 20th, 2026"] [--top-line TEXT] [--bottom-line TEXT]
+                            [--date "December 27th, 2026"] [--top-line TEXT] [--bottom-line TEXT]
                             [--title-font FONT.ttf] [--date-font FONT.ttf] [--cjk-font FONT.ttf] [--size 4000x5000]
                             [--shuffle] [--seed 0]
 
