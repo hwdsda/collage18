@@ -1,0 +1,19 @@
+[project]
+name = "collage18"
+version = "0.1.0"
+description = Create a photo collage with 25 photos for celebrating 18th birthday."
+readme = "README.md"
+authors = [
+    { name = "hwdsda", email = "hywang@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=13.0.0",
+]
+
+[project.scripts]
+collage18 = "collage18:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
